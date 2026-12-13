@@ -1,0 +1,57 @@
+{
+  "data": {
+    "rows": 10000,
+    "failures": 339,
+    "failures_by_mode_all": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 19
+    },
+    "test_rows": 2500,
+    "test_failures": 85,
+    "test_failures_by_main_mode": {
+      "TWF": 13,
+      "HDF": 36,
+      "PWF": 16,
+      "OSF": 18,
+      "RNF": 0,
+      "none": 2
+    },
+    "synthetic": true
+  },
+  "alert_budget_share": 0.05,
+  "results": {
+    "Tool-wear rule (time-based proxy)": {
+      "alerts": 125,
+      "failures_caught": 18,
+      "recall": 0.212,
+      "precision": 0.144,
+      "caught_by_main_mode": {
+        "TWF": 7,
+        "HDF": 2,
+        "PWF": 2,
+        "OSF": 6,
+        "RNF": 0,
+        "none": 1
+      }
+    },
+    "ML model (random forest)": {
+      "alerts": 125,
+      "failures_caught": 74,
+      "recall": 0.871,
+      "precision": 0.592,
+      "caught_by_main_mode": {
+        "TWF": 3,
+        "HDF": 36,
+        "PWF": 16,
+        "OSF": 18,
+        "RNF": 0,
+        "none": 1
+      },
+      "roc_auc": 0.978,
+      "average_precision": 0.854
+    }
+  }
+}
